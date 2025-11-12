@@ -10,4 +10,3 @@ A responsive website to showcase artwork and enable potential buyers to purchase
 - Contact form for inquiries
 - Purchase functionality for artwork
 
-## File Structure
